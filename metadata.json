@@ -1,0 +1,5 @@
+{
+  "name": "Sentinel AI Risk Registry",
+  "description": "A comprehensive enterprise-grade platform for cataloging, assessing, and mitigating risks associated with artificial intelligence deployments. Includes dashboard analytics, mitigation tracking, and AI-powered suggestion features.",
+  "requestFramePermissions": []
+}
